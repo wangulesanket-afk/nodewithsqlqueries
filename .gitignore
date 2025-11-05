@@ -1,0 +1,12 @@
+# Ignore environment files
+.env
+
+# Ignore database scripts or secret queries
+/services/sql/getEmployee.sql
+
+# Ignore node modules
+node_modules/
+
+# Ignore logs
+*.log
+logs/
